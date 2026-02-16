@@ -11,7 +11,8 @@ pipeline {
         stage('Clone Repository') {
             steps {
                 git branch: 'main',
-                url: 'https://github.com/mohak007/docker-node-app.git'
+                url: 'https://github.com/mohak007/docker-node-app.git',
+		credentialsId: 'github-cred'
             }
         }
 
